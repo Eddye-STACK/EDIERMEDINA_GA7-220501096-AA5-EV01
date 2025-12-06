@@ -1,0 +1,12 @@
+{
+  "name": "ediermedina_ga7-220501096-aa5-ev01",
+  "version": "1.0.0",
+  "description": "Servicio web para registro e inicio de sesi\u00f3n",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
